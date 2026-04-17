@@ -4,7 +4,7 @@
 This project provides a comprehensive, interactive overview of sales performance and revenue trends. The dashboard is designed to help business stakeholders track KPIs, identify top-performing regions, and analyze category successes to drive data-informed decision-making.
 
 ## 📸 Dashboard Snapshot
-![Dashboard Preview](Dashboard_Preview.png)
+![Dashboard Preview](<Screenshot 2026-04-17 230648.png>)
 *(Note: Ensure your uploaded screenshot is named exactly Dashboard_Preview.png)*
 
 ## 🛠️ Tools & Technologies Used
