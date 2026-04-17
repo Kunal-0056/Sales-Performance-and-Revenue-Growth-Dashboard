@@ -1,0 +1,101 @@
+Customer ID,Region,Country,Segment
+CUST-001,West,USA,Corporate
+CUST-002,East,USA,Home Office
+CUST-003,West,USA,Consumer
+CUST-004,West,USA,Corporate
+CUST-005,North,USA,Consumer
+CUST-006,West,USA,Home Office
+CUST-007,North,USA,Corporate
+CUST-008,North,USA,Consumer
+CUST-009,North,USA,Home Office
+CUST-010,West,USA,Consumer
+CUST-011,North,USA,Corporate
+CUST-012,South,USA,Consumer
+CUST-013,East,USA,Home Office
+CUST-014,West,USA,Home Office
+CUST-015,West,USA,Corporate
+CUST-016,South,USA,Home Office
+CUST-017,West,USA,Corporate
+CUST-018,South,USA,Corporate
+CUST-019,South,USA,Consumer
+CUST-020,South,USA,Corporate
+CUST-021,East,USA,Corporate
+CUST-022,South,USA,Home Office
+CUST-023,West,USA,Corporate
+CUST-024,South,USA,Consumer
+CUST-025,North,USA,Home Office
+CUST-026,South,USA,Home Office
+CUST-027,West,USA,Home Office
+CUST-028,West,USA,Corporate
+CUST-029,South,USA,Consumer
+CUST-030,West,USA,Consumer
+CUST-031,North,USA,Consumer
+CUST-032,South,USA,Consumer
+CUST-033,South,USA,Consumer
+CUST-034,South,USA,Home Office
+CUST-035,North,USA,Corporate
+CUST-036,East,USA,Corporate
+CUST-037,South,USA,Home Office
+CUST-038,South,USA,Consumer
+CUST-039,West,USA,Home Office
+CUST-040,North,USA,Corporate
+CUST-041,North,USA,Corporate
+CUST-042,North,USA,Corporate
+CUST-043,South,USA,Consumer
+CUST-044,North,USA,Corporate
+CUST-045,South,USA,Home Office
+CUST-046,North,USA,Consumer
+CUST-047,North,USA,Corporate
+CUST-048,West,USA,Corporate
+CUST-049,West,USA,Consumer
+CUST-050,East,USA,Consumer
+CUST-051,North,USA,Corporate
+CUST-052,East,USA,Consumer
+CUST-053,East,USA,Home Office
+CUST-054,West,USA,Consumer
+CUST-055,West,USA,Corporate
+CUST-056,North,USA,Consumer
+CUST-057,North,USA,Home Office
+CUST-058,East,USA,Home Office
+CUST-059,East,USA,Consumer
+CUST-060,West,USA,Corporate
+CUST-061,West,USA,Corporate
+CUST-062,North,USA,Corporate
+CUST-063,North,USA,Consumer
+CUST-064,West,USA,Consumer
+CUST-065,East,USA,Consumer
+CUST-066,South,USA,Corporate
+CUST-067,East,USA,Consumer
+CUST-068,East,USA,Corporate
+CUST-069,West,USA,Consumer
+CUST-070,East,USA,Corporate
+CUST-071,West,USA,Consumer
+CUST-072,North,USA,Home Office
+CUST-073,South,USA,Home Office
+CUST-074,North,USA,Consumer
+CUST-075,East,USA,Home Office
+CUST-076,South,USA,Home Office
+CUST-077,South,USA,Consumer
+CUST-078,South,USA,Consumer
+CUST-079,North,USA,Corporate
+CUST-080,South,USA,Consumer
+CUST-081,North,USA,Home Office
+CUST-082,West,USA,Home Office
+CUST-083,East,USA,Corporate
+CUST-084,East,USA,Corporate
+CUST-085,East,USA,Home Office
+CUST-086,East,USA,Consumer
+CUST-087,North,USA,Home Office
+CUST-088,South,USA,Consumer
+CUST-089,South,USA,Corporate
+CUST-090,East,USA,Consumer
+CUST-091,North,USA,Consumer
+CUST-092,South,USA,Corporate
+CUST-093,West,USA,Corporate
+CUST-094,West,USA,Corporate
+CUST-095,West,USA,Home Office
+CUST-096,South,USA,Corporate
+CUST-097,East,USA,Consumer
+CUST-098,South,USA,Home Office
+CUST-099,West,USA,Home Office
+CUST-100,South,USA,Consumer
